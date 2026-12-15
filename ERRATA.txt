@@ -16,6 +16,8 @@ E-009 Memory exhaustion on far-apart sequence numbers. CHANGED 22 November 2026 
 E-010 Whole missing stream. OPEN. T3 walks the streams it is given. A stream that is absent from the file is not seen, because nothing in the file says it should exist. Two ways to close it: an "expected streams" list in the declaration, or a stated limit in the README. Not decided; no code changed.
 E-011 Memory address in a detail line. CHANGED 22 November 2026 (no published expected result changed). Found by the mutation harness while preparing this build: a number written with a fraction or very long digits was printed with a memory address, so two runs gave different text. Fixed in the verifier; the detail line now shows the number, shortened if long.
 
+E-013 Comment window reopened. CHANGED 14 December 2026 (no vector, rule or expected result changed). The window closed on Tue 1 Dec 2026. It is reopened to Fri 15 Jan 2027 so that more readers can comment and repeat the run over the holiday period. Comments received before and after 1 Dec are all answered in the open. There will be no further extension. The specification text (DOI 10.5281/zenodo.23857888) still says 1 Dec 2026; the next numbered version will carry the new date, and until then this entry governs.
+
 Rule changes are not made in this build. Whether a rejected input is FAIL or HOLD (E-001, E-002) waits for outside readers' results. Code fixes that keep every published expected result are made now.
 
 Changes made: build 2026-11-22d, E-007 to E-009 and E-011 above (code and four new vectors). No expected result of the 55 published vectors was changed.

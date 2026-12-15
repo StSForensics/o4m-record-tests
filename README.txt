@@ -1,5 +1,5 @@
 START HERE (feedback welcome, no expertise needed)
-Want to help? Go to the section "Help us test it" below (about 15 minutes). Tell us what you find: open the Issues tab, tap New issue, and choose Comment, Reader report or Repeat run. Or email comments@sts-forensics.com with the subject "O4M Record Tests". Comment draft closes 1 Dec 2026.
+Want to help? Go to the section "Help us test it" below (about 15 minutes). Tell us what you find: open the Issues tab, tap New issue, and choose Comment, Reader report or Repeat run. Or email comments@sts-forensics.com with the subject "O4M Record Tests". Comment window reopened 14 Dec 2026 (first close 1 Dec 2026). It now closes Fri 15 Jan 2027.
 The format sheet for readers is PROFILE_V0.txt (in this folder). 
 The 50 test inputs are in blind_inputs. 
 Open items are in ERRATA.txt.
